@@ -4,9 +4,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "1. Kill heat; pot on cold damp towel, lid away 30 seconds: "
-    "burnt steam vents out, cooking stops. "
-    "2. Spoon top rice gently into clean warm bowl, stop 1 cm above base; "
+    "1. Kill heat; pot on cold damp towel, lid away 30 seconds so "
+    "burnt steam vents out, not into rice. "
+    "2. Spoon top rice gently into clean warm bowl, stop 1 cm above base, "
     "never scrape char. "
     "3. Fork-fluff, drape dry towel over bowl 2 minutes to catch steam; "
     "serve at once, unsealed."
